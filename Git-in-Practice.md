@@ -1,6 +1,6 @@
-1. Intoroduction to Git
- 1. Local Git
-   1. Why do programmers use Git?
+1. Git 소개
+ 1. 로컬 Git
+   1. 개발자들이 Git을 사용하는 이유
  2. Remote Git
 2. Git essentials
 3. Advanced Git
